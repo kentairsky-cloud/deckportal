@@ -1,0 +1,6 @@
+plugins { id "com.android.application" version "8.5.2" }
+android {
+    namespace "deck.portal"
+    compileSdk 34
+    defaultConfig { applicationId "deck.portal"; minSdk 28; targetSdk 29; versionCode 1; versionName "1.0" }
+}
